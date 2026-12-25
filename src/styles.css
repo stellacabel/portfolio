@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
 :root{--bg:#fff;--soft:#f1f8f3;--ink:#0f2a1c;--muted:#46594e;--blue:#16794a;--line:#d8e7dd}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:96px}
@@ -85,3 +86,34 @@ nav a:not(.navbtn):hover{color:var(--blue);box-shadow:0 3px 0 var(--blue)}
 .contactlinks>a:hover,.contactlinks>button:hover{background:var(--soft);padding-left:16px;padding-right:16px}
 footer a:hover{color:#b9dcc6}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Dark arch design */
+:root{--bg:#06140d;--soft:#0c2217;--ink:#f4f8f5;--muted:#b4c8bc;--blue:#8fd6ae;--line:#ffffff1f}
+body{font-family:'Poppins',system-ui,sans-serif;font-weight:500;background:radial-gradient(circle at 8% 10%,#17492f 0,transparent 36rem),radial-gradient(circle at 100% 45%,#123d28 0,transparent 32rem),var(--bg)}
+h1,h2{font-weight:500}
+h3,h4{font-weight:600}
+header,.project,nav{background:#081a11}
+.work,.direction{background:#0c2217b3}
+.brand>span{background:none;border:1px solid var(--blue);border-radius:50%}
+.btn,nav .navbtn{background:#fff;color:#0b2417;border:1px solid #fff;border-radius:99px;padding:14px 30px}
+.btn.ghost{background:none;color:#fff;border-color:#ffffff55}
+.btn:hover,nav .navbtn:hover{background:var(--blue);border-color:var(--blue);color:#0b2417}
+.eyebrow{display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:'';width:44px;height:1px;background:var(--blue)}
+.hero{grid-template-columns:1.2fr .8fr;min-height:calc(100vh - 80px)}
+h1{font-size:clamp(46px,6.5vw,82px)}
+h1>span{display:block;color:var(--blue)}
+.arch{margin:0;width:100%;max-width:420px;justify-self:center}
+.arch img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;display:block;border-radius:999px 999px 10px 10px;border:1px solid var(--line);box-shadow:0 30px 80px #0009;transition:transform .4s}
+.arch img:hover{transform:translateY(-8px)}
+figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:20px;font-weight:700}
+.visual{background:#10301f}
+footer{background:#030c07}
+footer .brand>span{background:none;color:#fff}
+.tags span:hover,.directiontags span:hover{color:#0b2417}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}}
+
+/* Titles and explanations use different fonts */
+h1,h2,h3,h4,.brand,figcaption{font-family:'Playfair Display',Georgia,serif;letter-spacing:0}
+h1,h2,h3,h4{font-weight:600}
+p,li{font-family:'Poppins',system-ui,sans-serif;font-weight:300}
